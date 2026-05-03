@@ -1,0 +1,17 @@
+# Go build
+bin/
+build/
+dist/
+
+# env
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# logs
+*.log
